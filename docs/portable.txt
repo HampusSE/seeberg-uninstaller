@@ -1,0 +1,19 @@
+Seeberg Uninstaller · Windows x64
+
+Packa upp ZIP-filen och öppna Seeberg Uninstaller.exe som vanlig användare.
+Ctrl + F söker i programlistan. Om programmet redan är borta, välj Sök rester.
+Kontrollera hela sökvägen. Låt osäkra träffar vara omarkerade.
+Karantänen kan bara återställa det du själv har flyttat dit. Säkerhetskopiera
+det du vill behålla innan du kör ett programs egen avinstallerare.
+
+Extract the ZIP and open Seeberg Uninstaller.exe as a standard user.
+Press Ctrl + F to find an app or use Sök rester if you already removed it.
+Check the full path and leave anything unfamiliar unchecked.
+Quarantine can only restore items you moved there. Back up files you want to
+keep before running an app's own uninstaller. The interface is in Swedish.
+
+https://github.com/HampusSE/seeberg-uninstaller
+https://github.com/HampusSE/seeberg-uninstaller/blob/main/README.en.md
+
+MIT · LICENSE
+Tredjepartslicenser / Third-party notices · THIRD-PARTY.txt

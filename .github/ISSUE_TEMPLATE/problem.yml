@@ -1,0 +1,42 @@
+name: Rapportera ett fel / Report a bug
+description: Något i Seeberg Uninstaller fungerar inte som väntat. You can also write in English.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        [Säkerhetsbrist? Rapportera privat. / Security issue? Report privately.](https://github.com/HampusSE/seeberg-uninstaller/blob/main/SECURITY.md)
+
+        Använd påhittade sökvägar och utelämna registerexporter. / Use sample paths and leave out registry exports.
+  - type: input
+    id: version
+    attributes:
+      label: Appversion och Windows-version / App and Windows versions
+      placeholder: "Seeberg Uninstaller 0.1.0, Windows 11 x64"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Vilken del gäller det? / Which part is affected?
+      options:
+        - Avinstallation / Uninstall
+        - Sök rester / Leftover scan
+        - Karantän / Quarantine
+        - Windows-appar / Windows apps
+        - Optimering / Visual effects
+        - Annat / Other
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Vad gjorde du? / Steps to reproduce
+      description: Beskriv vad du redan har gjort. Du behöver inte upprepa en borttagning. / No need to repeat a removal.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Vad hände och vad väntade du dig? / Actual and expected results
+    validations:
+      required: true
